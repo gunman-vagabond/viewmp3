@@ -1,7 +1,26 @@
 a {text-decoration:none;}
 
-body,table {
-	font-family: ƒƒCƒŠƒI;
-	font-size: 10pt;
+body, table {
+	font-family: ï¿½ï¿½ï¿½Cï¿½ï¿½ï¿½I;
+	font-size: 24pt !important;
 	word-break: break-all;
+}
+
+/* Ensure form controls and common elements scale up even if inline styles exist */
+button, input, select, textarea, td, th, a, h1, h2, h3, h4 {
+	font-size: 24pt !important;
+}
+
+/* Left navigation cells (narrow column) and mp3 list links */
+td[valign="top"] a {
+	font-size: 24pt !important;
+}
+
+#mp3list, #mp3list td, #mp3list a {
+	font-size: 24pt !important;
+}
+
+/* Make the centered title more prominent */
+td[align="center"] font {
+	font-size: 36pt !important;
 }

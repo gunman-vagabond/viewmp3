@@ -71,8 +71,9 @@ exit;
 sub header {
 	binmode STDOUT, ":encoding(cp932)";
 	print "Content-type: text/html; charset=Shift_JIS\n\n";
+	my $css_ver = time();
 	print "<html><head><META HTTP-EQUIV=\"Content-type\" CONTENT=\"text/html; charset=Shift_JIS\">\n";
-	print "<title>$title</title><link rel=\"stylesheet\" type=\"text/css\" href=\"$base/style.css\">\n";
+	print "<title>$title</title><link rel=\"stylesheet\" type=\"text/css\" href=\"$base/style.css?v=$css_ver\">\n";
 	$head = 1;
 }
 
@@ -147,9 +148,9 @@ END
 	}
 
 	print "<body background=\"$bg_img\" bgcolor=\"$bg_color\"><center>\n";
-	print "<table width=98%><tr><td width=60 valign=top>";
+	print "<table width=98%><tr><td _width=60 valign=top>";
 	if ($home) {print "<a href=\"$home\">HOME</a>";}
-	print "</td><td align=center><font color=\"$title_color\" size=\"+1\"><b>$title</b></font></td><td width=60></td></tr></table>\n";
+	print "</td><td align=center><font color=\"$title_color\" size=\"+2\"><b>$title</b></font></td><td width=60></td></tr></table>\n";
 
 	print "<p><b>フォルダ:</b> " . ($rel_dir ne '' ? $rel_dir : '（ルート）') . "</p>\n";
 	print "<table width=98%><tr><td align=left>\n";
@@ -356,9 +357,9 @@ sub play {
 	}
 
 	print "<body background=\"$bg_img\" bgcolor=\"$bg_color\"><center>\n";
-	print "<table width=98%><tr><td width=60 valign=top>";
+	print "<table width=98%><tr><td _width=60 valign=top>";
 	if ($home) {print "<a href=\"$home\">HOME</a>";}
-	print "</td><td align=center><font color=\"$title_color\" size=\"+1\"><b>$title</b></font></td><td width=60></td></tr></table>\n";
+	print "</td><td align=center><font color=\"$title_color\" size=\"+2\"><b>$title</b></font></td><td width=60></td></tr></table>\n";
 
 	print "<p><a href=\"$back_href\">&laquo; 一覧に戻る</a></p>\n";
 	print "<h3 id=\"trackTitle\">$file</h3>\n";
