@@ -1,0 +1,73 @@
+Content-type: text/html; charset=Shift_JIS
+
+<html><head><META HTTP-EQUIV="Content-type" CONTENT="text/html; charset=Shift_JIS">
+<title>mp3</title><link rel="stylesheet" type="text/css" href="./viewdata/style.css">
+</head>
+<body background="" bgcolor="#688A53"><center>
+<table width=98%><tr><td width=60 valign=top><a href="http://gunman.mydns.jp/mp3/cgi/viewmp3/viewmp3.cgi">HOME</a></td><td align=center><font color="#C0D391" size="+1"><b>mp3</b></font></td><td width=60></td></tr></table>
+<p><a href="viewmp3.all.new.cgi?dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I">&laquo; 一覧に戻る</a></p>
+<h3 id="trackTitle">08 I'll Remember You.mp3</h3>
+<div id="coverDiv" style="color:#666;">カバー画像なし</div>
+<p id="trackInfo"><br></p>
+<div style="margin:30px auto; text-align:center;"><audio id="audio_player" controls preload="auto" playsinline style="width:90%; max-width:600px; height:80px; display:inline-block; vertical-align:middle;"><source src="viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=08%20I%27ll%20Remember%20You.mp3" type="audio/mpeg">ブラウザが audio タグに対応していません。</audio></div>
+<div style="height:40px;"></div>
+<div id="lyricsSection" style="margin:12px auto; width:90%; max-width:800px; text-align:left;">
+  <h4 id="lyricsHeading">歌詞</h4>
+  <div id="lyricsText" style="white-space:pre-wrap; border:1px dashed #ccc; padding:8px; background:#fff; max-width:100%; text-align:left; min-height:120px;"></div>
+</div>
+<div style="margin:12px 0;"><button type=button id="prevButton" style="font-size:16px;padding:10px 16px;margin-right:8px;">&#9664; 前の曲</button>
+<button type=button id="playButton" style="font-size:18px; padding:14px 22px; border-radius:10px; border:1px solid #666; background:#f5f5f5; color:#000; cursor:pointer;">&#9658; 再生 / 一時停止</button>
+<button type=button id="nextButton" style="font-size:16px;padding:10px 16px;margin-left:8px;">次の曲 &#9654;</button>
+</div>
+<script>
+var playlistData = [{"title":"","file":"01 Story.mp3","artist":"","lyrics":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=01%20Story.mp3"},{"title":"","file":"02 Believe.mp3","artist":"","lyrics":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=02%20Believe.mp3"},{"file":"03 ONE.mp3","title":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=03%20ONE.mp3","lyrics":"","artist":""},{"artist":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=04%20YOU%20ARE%20MY%20STAR.mp3","lyrics":"","file":"04 YOU ARE MY STAR.mp3","title":""},{"artist":"","lyrics":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=05%20So%20Special%20-Version%20A.I.-.mp3","title":"","file":"05 So Special -Version A.I.-.mp3"},{"stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=06%20%E5%A4%A7%E5%88%87%E3%81%AA%E3%82%82%E3%81%AE.mp3","lyrics":"","artist":"","file":"06 \u5927\u5207\u306a\u3082\u306e.mp3","title":""},{"lyrics":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=07%20%E3%81%8A%E3%81%8F%E3%82%8A%E3%81%B3%E3%81%A8.mp3","artist":"","file":"07 \u304a\u304f\u308a\u3073\u3068.mp3","title":""},{"stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=08%20I%27ll%20Remember%20You.mp3","lyrics":"","artist":"","file":"08 I'll Remember You.mp3","title":""},{"lyrics":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=09%20%E3%83%9E%E3%82%A4%E2%98%86%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89.mp3","artist":"","title":"","file":"09 \u30de\u30a4\u2606\u30d5\u30ec\u30f3\u30c9.mp3"},{"artist":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=10%20MUSIC.mp3","lyrics":"","file":"10 MUSIC.mp3","title":""},{"file":"11 I Wanna Know.mp3","title":"","artist":"","lyrics":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=11%20I%20Wanna%20Know.mp3"},{"lyrics":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=12%20LIFE.mp3","artist":"","file":"12 LIFE.mp3","title":""},{"lyrics":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=13%20E.O..mp3","artist":"","file":"13 E.O..mp3","title":""},{"file":"14 Another Day.mp3","title":"","lyrics":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=14%20Another%20Day.mp3","artist":""},{"title":"","file":"15 365.mp3","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=15%20365.mp3","lyrics":"","artist":""},{"artist":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=16%20%E6%9C%80%E7%B5%82%E5%AE%A3%E5%91%8A.mp3","lyrics":"","title":"","file":"16 \u6700\u7d42\u5ba3\u544a.mp3"},{"file":"17 All for you -Movie Short Ver.-.mp3","title":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=17%20All%20for%20you%20-Movie%20Short%20Ver.-.mp3","lyrics":"","artist":""},{"file":"18 Story [Re-born].mp3","title":"","stream":"viewmp3.all.new.cgi?mode=stream&dir=%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%2FAI%2FBEST%20A.I&file=18%20Story%20%5BRe-born%5D.mp3","lyrics":"","artist":""}];
+var currentIndex = 7;
+var audio, btn, prevBtn, nextBtn;
+function setTrack(idx) {
+  if (idx < 0 || idx >= playlistData.length) return;
+  var track = playlistData[idx];
+  document.getElementById('trackTitle').textContent = track.file;
+  document.getElementById('trackInfo').innerHTML = track.title + '<br>' + track.artist;
+  document.getElementById('lyricsText').innerHTML = track.lyrics || '<span style="color:#666;">歌詞はありません</span>';
+  audio.src = track.stream;
+  audio.load();
+  currentIndex = idx;
+  updatePrevNextButtons();
+}
+
+function updatePrevNextButtons() {
+  if (prevBtn) prevBtn.disabled = (currentIndex <= 0);
+  if (nextBtn) nextBtn.disabled = (currentIndex >= playlistData.length - 1);
+}
+
+function initializePlayer() {
+  audio = document.getElementById('audio_player');
+  btn = document.getElementById('playButton');
+  prevBtn = document.getElementById('prevButton');
+  nextBtn = document.getElementById('nextButton');
+  if (btn && audio) {
+    btn.addEventListener('click', function() { if (audio.paused) { audio.play(); } else { audio.pause(); } });
+    audio.addEventListener('play', function() { btn.textContent = '一時停止'; });
+    audio.addEventListener('pause', function() { btn.textContent = '再生'; });
+    btn.textContent = audio.paused ? '再生' : '一時停止';
+  }
+  if (prevBtn) { prevBtn.addEventListener('click', function() { if (currentIndex > 0) { setTrack(currentIndex - 1); audio.play(); } }); }
+  if (nextBtn) { nextBtn.addEventListener('click', function() { if (currentIndex < playlistData.length - 1) { setTrack(currentIndex + 1); audio.play(); } }); }
+  if (audio) { audio.addEventListener('ended', function() { if (currentIndex < playlistData.length - 1) { setTrack(currentIndex + 1); audio.play(); } }); }
+  setTrack(currentIndex);
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initializePlayer);
+} else {
+  initializePlayer();
+}
+
+window.onerror = function(message, source, lineno, colno, error) {
+  if (window.console && window.console.error) {
+    window.console.error('viewmp3 JS error:', message, 'at', source + ':' + lineno + ':' + colno, error);
+  }
+};
+</script>
+<br><a href="http://cgi-design.net" target="_blank">CGI-design</a>
+</center></body></html>

@@ -1,0 +1,10 @@
+use strict;
+use warnings;
+use Encode;
+my $val = '%E5%A4%A7%E5%A3%B0%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89.mp3';
+$val =~ s/%([A-Fa-f0-9]{2})/chr(hex($1))/eg;
+print "raw=" . unpack('H*', $val) . "\n";
+my $cp = eval { decode('cp932', $val, Encode::FB_CROAK) };
+print 'cp=' . (defined $cp ? $cp : '<fail>') . "\n";
+my $utf = eval { decode('utf8', $val, Encode::FB_CROAK) };
+print 'utf=' . (defined $utf ? $utf : '<fail>') . "\n";
